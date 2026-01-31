@@ -1,0 +1,30 @@
+{{ define "partial:header" -}}
+<nav class="navbar navbar-expand bg-body-tertiary rounded">
+  <div class="container-fluid align-items-start">
+    <ul class="navbar-nav">
+      <li class="nav-item dropdown">
+        <button class="btn btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class="dropdown-menu" id="navigation">
+          <li class="btn-group dropdown-item" >Foo Link</li>
+          <li class="btn-group dropdown-item" >bar Link</li>
+          <li><hr class="dropdown-divider"></li>
+          <li class="btn-group dropdown-item" role="group">
+            <input type="radio" class="btn-check" name="darkmode" id="system">
+            <label class="btn btn-outline-secondary" for="system"><i class="bi bi-laptop"></i></label>
+
+            <input type="radio" class="btn-check" name="darkmode" id="light">
+            <label class="btn btn-outline-secondary" for="light"><i class="bi bi-sun-fill"></i></label>
+
+            <input type="radio" class="btn-check" name="darkmode" id="dark">
+            <label class="btn btn-outline-secondary" for="dark"><i class="bi bi-moon-stars-fill"></i></label>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    <a class="navbar-brand" href="#">Containable</a>
+  </div>
+</nav>
+{{ end -}}

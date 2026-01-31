@@ -1,0 +1,14 @@
+{{ define "view:title"}}Hello World{{ end -}}
+
+{{ define "view:meta" -}}
+<meta name="page" content="home">
+{{ end -}}
+
+{{ define "view:main" -}}
+<div class="container-fluid">
+  <p>This is an example page.</p>
+</div>
+{{ end -}}
+
+{{/* Select the output renderer: `default.html` is the default HTML view for the application */}}
+{{ template "default.html" }}

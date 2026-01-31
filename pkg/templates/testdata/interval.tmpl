@@ -1,0 +1,4 @@
+
+{{- range . }}
+{{ .String | format "%16s" }}: {{ . | interval }}
+{{- end }}

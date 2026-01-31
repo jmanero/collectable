@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang='en'>
+
+<head>
+  <meta charset='utf-8'>
+  <title>{{template "view:title" .}}</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+{{ embed "view:meta" 2 . }}
+
+  <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/bootstrap-icons.min.css">
+  <script src="/static/js/darkmode.js"></script>
+
+  <style type="text/css">
+    html, body {
+      min-height: 100vh;
+    }
+  </style>
+</head>
+
+<body class="d-flex flex-column">
+  <header class="sticky-top m-3">
+{{ embed "partial:header" 4 . }}
+  </header>
+
+  <main class="mx-3 flex-grow-1">
+{{ embed "view:main" 4 . }}
+  </main>
+
+  <footer class="m-3">
+{{ embed "partial:footer" 4 . }}
+  </footer>
+
+<script src="/static/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
