@@ -1,0 +1,12 @@
+---
+version: "2"
+sql:
+  - engine: "postgresql"
+    queries: "pkg/database/plan"
+    schema: "assets/migrations/postgres"
+
+    gen:
+      go:
+        package: "model"
+        out: "pkg/database/model"
+        sql_package: "pgx/v5"
